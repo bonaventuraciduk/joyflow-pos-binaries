@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
-  "title": "Joyflow POS v2.0.2",
-  "notes": "Pembaruan otomatis Joyflow POS",
-  "download_url": "https://github.com/bonaventuraciduk/joyflow-pos-binaries/releases/download/v2.0.2/Joyflow_POS_Windows.zip"
+  "version": "2.0.11",
+  "title": "Joyflow POS v2.0.11",
+  "notes": "Pembaruan billing, pembayaran split, laporan kasir dan sinkronisasi transaksi.",
+  "download_url": "https://github.com/bonaventuraciduk/joyflow-pos-binaries/releases/download/v2.0.11/Joyflow_POS_Windows.zip"
 }
