@@ -1,6 +1,6 @@
 {
-  "version": "2.0.11",
-  "title": "Joyflow POS v2.0.11",
-  "notes": "Pembaruan billing, pembayaran split, laporan kasir dan sinkronisasi transaksi.",
-  "download_url": "https://github.com/bonaventuraciduk/joyflow-pos-binaries/releases/download/v2.0.11/Joyflow_POS_Windows.zip"
+  "version": "2.0.12",
+  "title": "Joyflow POS v2.0.12",
+  "notes": "Monitoring versi terminal, status sync dan antrean offline. Selesaikan transaksi dan tutup POS sebelum menjalankan launcher.",
+  "download_url": "https://github.com/bonaventuraciduk/joyflow-pos-binaries/releases/download/v2.0.12/Joyflow_POS_Windows.zip"
 }
